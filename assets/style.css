@@ -1,0 +1,19 @@
+.header-description {
+    color: #CFCFCF;
+    margin: 4px auto;
+    text-align: center;
+    max-width: 384px;
+}
+.header-tittle {
+    color: #CFCFCF;
+    text-align: center;
+}
+.header-emoji {
+    align-content: center;
+}
+.header {
+    background-color: black;
+}
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
